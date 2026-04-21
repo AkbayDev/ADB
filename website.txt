@@ -1,0 +1,19 @@
+website
+    thai boks club
+
+    front-end: 
+        fotos van club
+        uitleg
+        pagina om lid te worden
+        contact
+        aanduiden of je komt naar volgende les
+
+    back-end:
+        log in gegevens --> nieuw lid aanmaken/bestaand lid oproepen:
+            naam
+            leeftijd
+            categorie: competitie of recreatief
+            betaal status: betaald of niet betaald
+            lessen schema: kom je of kom je niet
+
+        lessen schema: hoeveel leerlingen komen er
